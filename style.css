@@ -115,35 +115,31 @@ nav{
 }
 
 /* LOGO */
-
-/* LOGO */
 .logo{
     display:flex;
     align-items:center;
 }
 
 .logo img{
-    width:130px;
-    height:100px;
+    width:180px;
+    height:130px;
     object-fit:contain;
     display:block;
 }
 
-/* RESPONSIVE LOGO */
 @media(max-width:900px){
     .logo img{
-        width:110px;
-        height:90px;
+        width:150px;
+        height:110px;
     }
 }
 
 @media(max-width:600px){
     .logo img{
-        width:90px;
-        height:75px;
+        width:120px;
+        height:90px;
     }
 }
-
 
 .nav-links{display:flex;gap:25px;}
 
